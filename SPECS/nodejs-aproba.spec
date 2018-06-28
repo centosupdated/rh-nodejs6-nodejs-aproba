@@ -10,7 +10,7 @@
 
 Name:		%{?scl_prefix}nodejs-aproba
 Version:	1.0.4
-Release:	3%{?dist}
+Release:	4%{?dist}
 Summary:	Function argument validator
 
 License:	ISC
@@ -58,6 +58,9 @@ cp -pr package.json *.js \
 %{nodejs_sitelib}/%{packagename}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.4-4
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Fri Mar 10 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.4-3
 - Correct license
 
